@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="sierra circular">
+
+<defs>
+  <radialGradient id="vig" cx="50%" cy="42%" r="70%">
+    <stop offset="0%" stop-color="#1b1e24"/><stop offset="100%" stop-color="#14161b"/>
+  </radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#4d545e"/><stop offset="55%" stop-color="#3a4048"/><stop offset="100%" stop-color="#262a31"/>
+  </linearGradient>
+  <linearGradient id="metalh" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#4d545e"/><stop offset="55%" stop-color="#3a4048"/><stop offset="100%" stop-color="#262a31"/>
+  </linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ff8a00"/><stop offset="100%" stop-color="#d96f00"/>
+  </linearGradient>
+  <linearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#9aa1ab"/><stop offset="100%" stop-color="#565d69"/>
+  </linearGradient>
+</defs>
+<rect width="480" height="360" fill="url(#vig)"/>
+<ellipse cx="240" cy="306" rx="140" ry="16" fill="#000" opacity=".35"/>
+<g>
+ <rect x="86" y="252" width="300" height="16" rx="8" fill="url(#blade)"/>
+ <circle cx="216" cy="196" r="76" fill="url(#blade)"/>
+ <circle cx="216" cy="196" r="76" fill="none" stroke="#262a31" stroke-width="8" stroke-dasharray="14 9"/>
+ <circle cx="216" cy="196" r="20" fill="#262a31"/><circle cx="216" cy="196" r="8" fill="#6b7380"/>
+ <path d="M128 190 A88 88 0 0 1 216 102 L216 130 A62 62 0 0 0 154 190 Z" fill="url(#acc)"/>
+ <path d="M216 102 A88 88 0 0 1 304 190 L278 190 A62 62 0 0 0 216 130 Z" fill="url(#acc)"/>
+ <rect x="286" y="118" width="96" height="44" rx="18" fill="url(#metal)"/>
+ <path d="M300 118 Q300 84 336 84 Q372 84 372 118" fill="none" stroke="#3a4048" stroke-width="18" stroke-linecap="round"/>
+ <rect x="292" y="150" width="60" height="12" rx="6" fill="#262a31"/>
+</g>
+</svg>

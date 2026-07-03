@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="latex">
+
+<defs>
+  <radialGradient id="vig" cx="50%" cy="42%" r="70%">
+    <stop offset="0%" stop-color="#1b1e24"/><stop offset="100%" stop-color="#14161b"/>
+  </radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#4d545e"/><stop offset="55%" stop-color="#3a4048"/><stop offset="100%" stop-color="#262a31"/>
+  </linearGradient>
+  <linearGradient id="metalh" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#4d545e"/><stop offset="55%" stop-color="#3a4048"/><stop offset="100%" stop-color="#262a31"/>
+  </linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ff8a00"/><stop offset="100%" stop-color="#d96f00"/>
+  </linearGradient>
+  <linearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#9aa1ab"/><stop offset="100%" stop-color="#565d69"/>
+  </linearGradient>
+</defs>
+<rect width="480" height="360" fill="url(#vig)"/>
+<ellipse cx="240" cy="308" rx="120" ry="13" fill="#000" opacity=".35"/>
+<g>
+ <path d="M148 130 L332 130 L322 292 Q321 304 308 304 L172 304 Q159 304 158 292 Z" fill="url(#metalh)"/>
+ <ellipse cx="240" cy="130" rx="92" ry="20" fill="#4d545e"/>
+ <ellipse cx="240" cy="128" rx="80" ry="15" fill="#262a31"/>
+ <path d="M154 190 L326 190 L320 268 L160 268 Z" fill="#e8e4da"/>
+ <rect x="154" y="196" width="170" height="26" fill="url(#acc)"/>
+ <text x="240" y="215" font-family="Arial" font-size="17" font-weight="bold" fill="#14161b" text-anchor="middle">L&#193;TEX</text>
+ <text x="240" y="250" font-family="Arial" font-size="14" fill="#262a31" text-anchor="middle">INTERIOR &#183; GAL&#211;N</text>
+ <path d="M150 128 Q240 66 330 128" fill="none" stroke="#6b7380" stroke-width="7" stroke-linecap="round"/>
+ <path d="M296 130 Q302 152 288 158 Q280 146 286 130 Z" fill="url(#acc)"/>
+</g>
+</svg>

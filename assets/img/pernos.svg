@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="pernos">
+
+<defs>
+  <radialGradient id="vig" cx="50%" cy="42%" r="70%">
+    <stop offset="0%" stop-color="#1b1e24"/><stop offset="100%" stop-color="#14161b"/>
+  </radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#4d545e"/><stop offset="55%" stop-color="#3a4048"/><stop offset="100%" stop-color="#262a31"/>
+  </linearGradient>
+  <linearGradient id="metalh" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#4d545e"/><stop offset="55%" stop-color="#3a4048"/><stop offset="100%" stop-color="#262a31"/>
+  </linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ff8a00"/><stop offset="100%" stop-color="#d96f00"/>
+  </linearGradient>
+  <linearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#9aa1ab"/><stop offset="100%" stop-color="#565d69"/>
+  </linearGradient>
+</defs>
+<rect width="480" height="360" fill="url(#vig)"/>
+<ellipse cx="240" cy="306" rx="140" ry="16" fill="#000" opacity=".35"/><g transform="rotate(14 150 140)">
+ <polygon points="124,125 137,116 163,116 176,125 176,155 163,164 137,164 124,155" fill="url(#metal)"/>
+ <circle cx="150" cy="140" r="11" fill="#6b7380"/>
+ <rect x="176" y="132" width="120" height="16" fill="url(#blade)"/>
+ <g stroke="#262a31" stroke-width="3"><line x1="186" y1="132" x2="180" y2="148"/><line x1="198" y1="132" x2="192" y2="148"/><line x1="210" y1="132" x2="204" y2="148"/><line x1="222" y1="132" x2="216" y2="148"/><line x1="234" y1="132" x2="228" y2="148"/><line x1="246" y1="132" x2="240" y2="148"/><line x1="258" y1="132" x2="252" y2="148"/><line x1="270" y1="132" x2="264" y2="148"/><line x1="282" y1="132" x2="276" y2="148"/></g>
+</g><g transform="rotate(-6 130 220)">
+ <polygon points="104,205 117,196 143,196 156,205 156,235 143,244 117,244 104,235" fill="url(#metal)"/>
+ <circle cx="130" cy="220" r="11" fill="#6b7380"/>
+ <rect x="156" y="212" width="150" height="16" fill="url(#blade)"/>
+ <g stroke="#262a31" stroke-width="3"><line x1="166" y1="212" x2="160" y2="228"/><line x1="178" y1="212" x2="172" y2="228"/><line x1="190" y1="212" x2="184" y2="228"/><line x1="202" y1="212" x2="196" y2="228"/><line x1="214" y1="212" x2="208" y2="228"/><line x1="226" y1="212" x2="220" y2="228"/><line x1="238" y1="212" x2="232" y2="228"/><line x1="250" y1="212" x2="244" y2="228"/><line x1="262" y1="212" x2="256" y2="228"/><line x1="274" y1="212" x2="268" y2="228"/><line x1="286" y1="212" x2="280" y2="228"/></g>
+</g>
+<polygon points="352,262 369,250 391,250 408,262 408,286 391,298 369,298 352,286" fill="url(#metal)"/>
+<circle cx="380" cy="274" r="13" fill="#14161b"/><circle cx="380" cy="274" r="13" fill="none" stroke="#6b7380" stroke-width="3"/>
+<circle cx="316" cy="278" r="20" fill="url(#blade)"/><circle cx="316" cy="278" r="9" fill="#14161b"/>
+</svg>

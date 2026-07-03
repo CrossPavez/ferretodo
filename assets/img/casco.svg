@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="casco">
+
+<defs>
+  <radialGradient id="vig" cx="50%" cy="42%" r="70%">
+    <stop offset="0%" stop-color="#1b1e24"/><stop offset="100%" stop-color="#14161b"/>
+  </radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#4d545e"/><stop offset="55%" stop-color="#3a4048"/><stop offset="100%" stop-color="#262a31"/>
+  </linearGradient>
+  <linearGradient id="metalh" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#4d545e"/><stop offset="55%" stop-color="#3a4048"/><stop offset="100%" stop-color="#262a31"/>
+  </linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ff8a00"/><stop offset="100%" stop-color="#d96f00"/>
+  </linearGradient>
+  <linearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#9aa1ab"/><stop offset="100%" stop-color="#565d69"/>
+  </linearGradient>
+</defs>
+<rect width="480" height="360" fill="url(#vig)"/>
+<ellipse cx="240" cy="296" rx="140" ry="15" fill="#000" opacity=".35"/>
+<g>
+ <path d="M120 236 Q120 118 240 118 Q360 118 360 236 Z" fill="url(#acc)"/>
+ <path d="M136 236 Q140 150 208 128 L208 236 Z" fill="rgba(255,255,255,.16)"/>
+ <rect x="216" y="98" width="48" height="34" rx="12" fill="url(#acc)"/>
+ <path d="M88 250 Q240 292 392 250 L392 236 L88 236 Z" fill="#d96f00"/>
+ <path d="M180 128 L180 214 M240 118 L240 214 M300 128 L300 214" stroke="#d96f00" stroke-width="8" fill="none"/>
+</g>
+</svg>

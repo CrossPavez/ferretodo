@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="taladro">
+
+<defs>
+  <radialGradient id="vig" cx="50%" cy="42%" r="70%">
+    <stop offset="0%" stop-color="#1b1e24"/><stop offset="100%" stop-color="#14161b"/>
+  </radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#4d545e"/><stop offset="55%" stop-color="#3a4048"/><stop offset="100%" stop-color="#262a31"/>
+  </linearGradient>
+  <linearGradient id="metalh" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#4d545e"/><stop offset="55%" stop-color="#3a4048"/><stop offset="100%" stop-color="#262a31"/>
+  </linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ff8a00"/><stop offset="100%" stop-color="#d96f00"/>
+  </linearGradient>
+  <linearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#9aa1ab"/><stop offset="100%" stop-color="#565d69"/>
+  </linearGradient>
+</defs>
+<rect width="480" height="360" fill="url(#vig)"/>
+<ellipse cx="240" cy="306" rx="140" ry="16" fill="#000" opacity=".35"/>
+<g>
+ <rect x="96" y="128" width="216" height="74" rx="20" fill="url(#metal)"/>
+ <rect x="96" y="128" width="216" height="20" rx="10" fill="rgba(255,255,255,.16)"/>
+ <circle cx="128" cy="165" r="22" fill="#262a31"/><circle cx="128" cy="165" r="12" fill="url(#acc)"/>
+ <g stroke="#262a31" stroke-width="4"><line x1="176" y1="138" x2="176" y2="192"/><line x1="190" y1="138" x2="190" y2="192"/><line x1="204" y1="138" x2="204" y2="192"/></g>
+ <rect x="304" y="140" width="34" height="50" rx="6" fill="url(#metalh)"/>
+ <rect x="336" y="148" width="24" height="34" rx="5" fill="#6b7380"/>
+ <rect x="358" y="158" width="76" height="14" rx="7" fill="url(#blade)"/>
+ <polygon points="434,158 452,165 434,172" fill="#9aa1ab"/>
+ <path d="M196 200 L188 268 Q186 284 202 284 L234 284 Q248 284 246 270 L240 200 Z" fill="url(#acc)"/>
+ <rect x="196" y="214" width="46" height="10" rx="5" fill="#d96f00"/>
+ <rect x="184" y="278" width="72" height="26" rx="8" fill="#262a31"/>
+ <rect x="184" y="278" width="72" height="8" rx="4" fill="rgba(255,255,255,.16)"/>
+ <rect x="242" y="196" width="16" height="22" rx="6" fill="#262a31"/>
+ <circle cx="290" cy="150" r="4" fill="#ff8a00"/>
+</g>
+</svg>

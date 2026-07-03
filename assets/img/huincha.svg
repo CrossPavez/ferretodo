@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="huincha">
+
+<defs>
+  <radialGradient id="vig" cx="50%" cy="42%" r="70%">
+    <stop offset="0%" stop-color="#1b1e24"/><stop offset="100%" stop-color="#14161b"/>
+  </radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#4d545e"/><stop offset="55%" stop-color="#3a4048"/><stop offset="100%" stop-color="#262a31"/>
+  </linearGradient>
+  <linearGradient id="metalh" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#4d545e"/><stop offset="55%" stop-color="#3a4048"/><stop offset="100%" stop-color="#262a31"/>
+  </linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ff8a00"/><stop offset="100%" stop-color="#d96f00"/>
+  </linearGradient>
+  <linearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#9aa1ab"/><stop offset="100%" stop-color="#565d69"/>
+  </linearGradient>
+</defs>
+<rect width="480" height="360" fill="url(#vig)"/>
+<ellipse cx="240" cy="300" rx="110" ry="14" fill="#000" opacity=".35"/>
+<g>
+ <rect x="146" y="112" width="164" height="156" rx="34" fill="url(#metal)"/>
+ <rect x="146" y="112" width="164" height="70" rx="34" fill="rgba(255,255,255,.16)"/>
+ <rect x="146" y="196" width="164" height="34" fill="url(#acc)"/>
+ <circle cx="228" cy="188" r="40" fill="#262a31"/><circle cx="228" cy="188" r="40" fill="none" stroke="#6b7380" stroke-width="3"/>
+ <text x="228" y="196" font-family="Arial" font-size="24" font-weight="bold" fill="#e8e4da" text-anchor="middle">5m</text>
+ <rect x="306" y="240" width="66" height="18" rx="4" fill="#e8e4da"/>
+ <g stroke="#262a31" stroke-width="2"><line x1="312" y1="240" x2="312" y2="250"/><line x1="319" y1="240" x2="319" y2="246"/><line x1="326" y1="240" x2="326" y2="250"/><line x1="333" y1="240" x2="333" y2="246"/><line x1="340" y1="240" x2="340" y2="250"/><line x1="347" y1="240" x2="347" y2="246"/><line x1="354" y1="240" x2="354" y2="250"/><line x1="361" y1="240" x2="361" y2="246"/><line x1="368" y1="240" x2="368" y2="250"/></g>
+ <rect x="370" y="236" width="10" height="26" rx="2" fill="#6b7380"/>
+ <rect x="196" y="96" width="60" height="22" rx="8" fill="#262a31"/>
+</g>
+</svg>

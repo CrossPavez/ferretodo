@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="destornilladores">
+
+<defs>
+  <radialGradient id="vig" cx="50%" cy="42%" r="70%">
+    <stop offset="0%" stop-color="#1b1e24"/><stop offset="100%" stop-color="#14161b"/>
+  </radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#4d545e"/><stop offset="55%" stop-color="#3a4048"/><stop offset="100%" stop-color="#262a31"/>
+  </linearGradient>
+  <linearGradient id="metalh" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#4d545e"/><stop offset="55%" stop-color="#3a4048"/><stop offset="100%" stop-color="#262a31"/>
+  </linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ff8a00"/><stop offset="100%" stop-color="#d96f00"/>
+  </linearGradient>
+  <linearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#9aa1ab"/><stop offset="100%" stop-color="#565d69"/>
+  </linearGradient>
+</defs>
+<rect width="480" height="360" fill="url(#vig)"/>
+<ellipse cx="240" cy="306" rx="140" ry="16" fill="#000" opacity=".35"/>
+<g transform="rotate(-16 240 220)">
+ <rect x="118" y="196" width="96" height="34" rx="16" fill="url(#acc)"/>
+ <rect x="108" y="202" width="22" height="22" rx="8" fill="#262a31"/>
+ <rect x="212" y="206" width="118" height="13" rx="6" fill="url(#blade)"/>
+ <polygon points="330,206 352,210 352,215 330,219" fill="#9aa1ab"/>
+</g>
+<g transform="rotate(0 240 220)">
+ <rect x="118" y="196" width="96" height="34" rx="16" fill="url(#acc)"/>
+ <rect x="108" y="202" width="22" height="22" rx="8" fill="#262a31"/>
+ <rect x="212" y="206" width="118" height="13" rx="6" fill="url(#blade)"/>
+ <polygon points="330,208 350,212.5 330,217" fill="#9aa1ab"/><line x1="336" y1="204" x2="336" y2="221" stroke="#9aa1ab" stroke-width="4"/>
+</g>
+<g transform="rotate(16 240 220)">
+ <rect x="118" y="196" width="96" height="34" rx="16" fill="url(#acc)"/>
+ <rect x="108" y="202" width="22" height="22" rx="8" fill="#262a31"/>
+ <rect x="212" y="206" width="118" height="13" rx="6" fill="url(#blade)"/>
+ <polygon points="330,206 352,210 352,215 330,219" fill="#9aa1ab"/>
+</g>
+</svg>
