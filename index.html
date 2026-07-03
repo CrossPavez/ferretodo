@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FerreTodo — Compara precios de ferretería en Chile</title>
+  <meta name="description" content="Comparador de precios de ferretería: herramientas, pernos, pinturas, electricidad y más. Encuentra el precio más bajo entre las grandes tiendas. Sitio de demostración." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20260703" />
+  <link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="%230b0c0f"/><path d="M18 4 8 18h6l-2 10L22 14h-6l2-10z" fill="%23ff8a00"/></svg>' />
+</head>
+<body>
+
+  <header class="nav" data-nav>
+    <div class="nav-inner">
+      <a class="logo" href="index.html" aria-label="FerreTodo, inicio">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1a1d24"/><path d="M18 4 8 18h6l-2 10L22 14h-6l2-10z" fill="#ff8a00"/></svg>
+        Ferre<b>Todo</b>
+      </a>
+      <button class="burger" data-burger aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" data-nav-links>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a class="btn btn-acc btn-sm nav-cta" href="catalogo.html">Comparar precios</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" data-hero>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div>
+          <p class="kicker">Comparador · Ferretería y construcción · Chile</p>
+          <h1>Todos los precios de la ferretería, <em>en un solo lugar</em>.</h1>
+          <p class="hero-sub">Comparamos herramientas, pernos, pinturas y materiales en las grandes tiendas del país, para que cada compra parta por el precio más bajo.</p>
+          <form class="search" action="catalogo.html" method="get" role="search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" name="q" placeholder="Busca taladros, pernos, látex…" aria-label="Buscar productos" />
+            <button class="btn btn-acc btn-sm" type="submit">Buscar</button>
+          </form>
+          <div class="chips">
+            <a class="chip" href="catalogo.html?q=taladro">Taladros</a>
+            <a class="chip" href="catalogo.html?cat=fijaciones">Pernos</a>
+            <a class="chip" href="catalogo.html?q=pintura">Pinturas</a>
+            <a class="chip" href="catalogo.html?q=cable">Cables</a>
+            <a class="chip" href="catalogo.html?cat=seguridad">Seguridad</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><b><span data-count-to="27">0</span></b><span>Productos</span></div>
+            <div class="stat"><b><span data-count-to="5">0</span></b><span>Tiendas</span></div>
+            <div class="stat"><b><span data-count-to="8">0</span></b><span>Categorías</span></div>
+            <div class="stat"><b><span data-count-to="130">0</span><i>+</i></b><span>Precios comparados</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal" data-delay="2">
+          <div class="frame"><img src="assets/img/hero.svg?v=20260703" alt="Panel de herramientas del catálogo FerreTodo" width="960" height="640" /></div>
+          <div class="float-card fc-1"><div><b>Esmeril Angular 4½"</b>Makita · 4 tiendas</div><span class="tag-down">−12%</span></div>
+          <div class="float-card fc-2"><div><b>$2.090</b>Cinta Teflón · mejor precio</div><span class="tag-down">−22%</span></div>
+        </div>
+      </div>
+      <div class="scroll-hint">Desliza</div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" data-marquee>
+        <span>Bosch<i></i>Makita<i></i>DeWalt<i></i>Stanley<i></i>Bahco<i></i>Truper<i></i>Fischer<i></i>3M<i></i>Philips<i></i>Gardena<i></i>Ceresita<i></i>Mamut<i></i>Inchalam<i></i>Cuprum<i></i></span>
+      </div>
+    </div>
+
+    <!-- ============ CATEGORÍAS ============ -->
+    <section class="section" id="categorias">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Catálogo completo</p>
+          <h2>Ocho categorías, de los pernos a las pinturas.</h2>
+          <p>Todo lo que esperas de una ferretería, ordenado para comparar sin vueltas.</p>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-card reveal" data-delay="1" href="catalogo.html?cat=electricas">
+            <img src="assets/img/taladro.svg?v=20260703" alt="Herramientas eléctricas" loading="lazy" />
+            <span class="cat-arrow" aria-hidden="true">→</span>
+            <div class="cat-body"><h3>Herramientas Eléctricas</h3><p>Taladros, esmeriles, sierras y más</p></div>
+          </a>
+          <a class="cat-card reveal" data-delay="2" href="catalogo.html?cat=manuales">
+            <img src="assets/img/martillo.svg?v=20260703" alt="Herramientas manuales" loading="lazy" />
+            <span class="cat-arrow" aria-hidden="true">→</span>
+            <div class="cat-body"><h3>Herramientas Manuales</h3><p>Martillos, llaves, huinchas</p></div>
+          </a>
+          <a class="cat-card reveal" data-delay="3" href="catalogo.html?cat=fijaciones">
+            <img src="assets/img/pernos.svg?v=20260703" alt="Pernos y fijaciones" loading="lazy" />
+            <span class="cat-arrow" aria-hidden="true">→</span>
+            <div class="cat-body"><h3>Pernos y Fijaciones</h3><p>Pernos, tornillos, clavos, tarugos</p></div>
+          </a>
+          <a class="cat-card reveal" data-delay="4" href="catalogo.html?cat=electricidad">
+            <img src="assets/img/cable.svg?v=20260703" alt="Electricidad" loading="lazy" />
+            <span class="cat-arrow" aria-hidden="true">→</span>
+            <div class="cat-body"><h3>Electricidad</h3><p>Cables, alargadores, iluminación</p></div>
+          </a>
+          <a class="cat-card reveal" data-delay="1" href="catalogo.html?cat=pinturas">
+            <img src="assets/img/latex.svg?v=20260703" alt="Pinturas y adhesivos" loading="lazy" />
+            <span class="cat-arrow" aria-hidden="true">→</span>
+            <div class="cat-body"><h3>Pinturas y Adhesivos</h3><p>Látex, esmaltes, accesorios</p></div>
+          </a>
+          <a class="cat-card reveal" data-delay="2" href="catalogo.html?cat=gasfiteria">
+            <img src="assets/img/llave-paso.svg?v=20260703" alt="Gasfitería" loading="lazy" />
+            <span class="cat-arrow" aria-hidden="true">→</span>
+            <div class="cat-body"><h3>Gasfitería</h3><p>Llaves de paso, flexibles, sellos</p></div>
+          </a>
+          <a class="cat-card reveal" data-delay="3" href="catalogo.html?cat=seguridad">
+            <img src="assets/img/casco.svg?v=20260703" alt="Seguridad" loading="lazy" />
+            <span class="cat-arrow" aria-hidden="true">→</span>
+            <div class="cat-body"><h3>Seguridad</h3><p>Cascos, guantes, lentes</p></div>
+          </a>
+          <a class="cat-card reveal" data-delay="4" href="catalogo.html?cat=jardin">
+            <img src="assets/img/carretilla.svg?v=20260703" alt="Jardín y exterior" loading="lazy" />
+            <span class="cat-arrow" aria-hidden="true">→</span>
+            <div class="cat-body"><h3>Jardín y Exterior</h3><p>Mangueras, carretillas, escaleras</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OFERTAS ============ -->
+    <section class="section" id="ofertas" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Mayor ahorro hoy</p>
+          <h2>Donde más conviene comparar.</h2>
+          <p>Los productos con mayor diferencia de precio entre tiendas ahora mismo. <a class="link-more" href="catalogo.html">Ver catálogo completo →</a></p>
+        </div>
+        <div class="grid-products">
+          <a class="prod-card reveal" data-delay="1" href="catalogo.html?p=teflon-pack">
+            <div class="p-img"><img src="assets/img/teflon.svg?v=20260703" alt="Cinta teflón" loading="lazy" /><span class="badge-save">−22%</span></div>
+            <div class="p-body">
+              <span class="p-brand">Tigre</span>
+              <h3 class="p-name">Cinta Teflón 12 mm × 10 m (pack 3)</h3>
+              <div class="p-rating"><span class="stars">★★★★★</span> 4,6 · 154 reseñas</div>
+              <div class="p-price"><span class="from">Desde</span><b>$2.090</b><span class="at">en <i>Easy</i> · 5 tiendas</span></div>
+            </div>
+          </a>
+          <a class="prod-card reveal" data-delay="2" href="catalogo.html?p=lentes-seguridad">
+            <div class="p-img"><img src="assets/img/lentes.svg?v=20260703" alt="Lentes de seguridad" loading="lazy" /><span class="badge-save">−19%</span></div>
+            <div class="p-body">
+              <span class="p-brand">3M</span>
+              <h3 class="p-name">Lentes de Seguridad Antiempañante UV</h3>
+              <div class="p-rating"><span class="stars">★★★★★</span> 4,6 · 389 reseñas</div>
+              <div class="p-price"><span class="from">Desde</span><b>$2.990</b><span class="at">en <i>Imperial</i> · 5 tiendas</span></div>
+            </div>
+          </a>
+          <a class="prod-card reveal" data-delay="3" href="catalogo.html?p=cable-25m">
+            <div class="p-img"><img src="assets/img/cable.svg?v=20260703" alt="Cable eléctrico" loading="lazy" /><span class="badge-save">−15%</span></div>
+            <div class="p-body">
+              <span class="p-brand">Cocesa</span>
+              <h3 class="p-name">Cable Libre de Halógenos 2,5 mm² (25 m)</h3>
+              <div class="p-rating"><span class="stars">★★★★★</span> 4,8 · 76 reseñas</div>
+              <div class="p-price"><span class="from">Desde</span><b>$25.490</b><span class="at">en <i>Construmart</i> · 5 tiendas</span></div>
+            </div>
+          </a>
+          <a class="prod-card reveal" data-delay="4" href="catalogo.html?p=esmeril-angular">
+            <div class="p-img"><img src="assets/img/esmeril.svg?v=20260703" alt="Esmeril angular" loading="lazy" /><span class="badge-save">−12%</span></div>
+            <div class="p-body">
+              <span class="p-brand">Makita</span>
+              <h3 class="p-name">Esmeril Angular 4½" 720 W</h3>
+              <div class="p-rating"><span class="stars">★★★★★</span> 4,8 · 428 reseñas</div>
+              <div class="p-price"><span class="from">Desde</span><b>$36.990</b><span class="at">en <i>Imperial</i> · 4 tiendas</span></div>
+            </div>
+          </a>
+          <a class="prod-card reveal" data-delay="5" href="catalogo.html?p=llave-ajustable">
+            <div class="p-img"><img src="assets/img/llave-ajustable.svg?v=20260703" alt="Llave ajustable" loading="lazy" /><span class="badge-save">−12%</span></div>
+            <div class="p-body">
+              <span class="p-brand">Bahco</span>
+              <h3 class="p-name">Llave Ajustable Cromada 10"</h3>
+              <div class="p-rating"><span class="stars">★★★★★</span> 4,8 · 341 reseñas</div>
+              <div class="p-price"><span class="from">Desde</span><b>$14.990</b><span class="at">en <i>Construmart</i> · 4 tiendas</span></div>
+            </div>
+          </a>
+          <a class="prod-card reveal" data-delay="6" href="catalogo.html?p=escalera-6p">
+            <div class="p-img"><img src="assets/img/escalera.svg?v=20260703" alt="Escalera tijera" loading="lazy" /><span class="badge-save">−10%</span></div>
+            <div class="p-body">
+              <span class="p-brand">Cuprum</span>
+              <h3 class="p-name">Escalera Tijera Aluminio 6 Peldaños</h3>
+              <div class="p-rating"><span class="stars">★★★★★</span> 4,7 · 203 reseñas</div>
+              <div class="p-price"><span class="from">Desde</span><b>$43.990</b><span class="at">en <i>Imperial</i> · 5 tiendas</span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CÓMO FUNCIONA ============ -->
+    <section class="section" id="como-funciona" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Cómo funciona</p>
+          <h2>Tres pasos y compras al mejor precio.</h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal" data-delay="1">
+            <span class="num">01</span>
+            <h3>Busca y filtra</h3>
+            <p>Encuentra el producto por nombre, categoría, marca o rango de precio. De los taladros a los tarugos.</p>
+          </div>
+          <div class="step reveal" data-delay="2">
+            <span class="num">02</span>
+            <h3>Compara tiendas</h3>
+            <p>Vemos el mismo producto en Sodimac, Easy, Construmart, Imperial y Chilemat, con su historial de precios.</p>
+          </div>
+          <div class="step reveal" data-delay="3">
+            <span class="num">03</span>
+            <h3>Compra donde convenga</h3>
+            <p>Te llevamos directo a la tienda con el precio más bajo. Tú decides dónde comprar; nosotros solo comparamos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <p class="kicker">Sección destacada</p>
+            <h2>¿Buscas pernos? La sección de fijaciones está completa.</h2>
+          </div>
+          <a class="btn btn-acc" href="catalogo.html?cat=fijaciones">Ver pernos y fijaciones</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html" style="margin-bottom:1rem">
+            <svg viewBox="0 0 32 32" aria-hidden="true" width="30" height="30"><rect width="32" height="32" rx="7" fill="#1a1d24"/><path d="M18 4 8 18h6l-2 10L22 14h-6l2-10z" fill="#ff8a00"/></svg>
+            Ferre<b>Todo</b>
+          </a>
+          <p class="about">Comparador de precios de ferretería y construcción. Reunimos los precios de las grandes tiendas para que compres informado.</p>
+        </div>
+        <div>
+          <h4>Categorías</h4>
+          <ul>
+            <li><a href="catalogo.html?cat=electricas">Herramientas Eléctricas</a></li>
+            <li><a href="catalogo.html?cat=fijaciones">Pernos y Fijaciones</a></li>
+            <li><a href="catalogo.html?cat=pinturas">Pinturas</a></li>
+            <li><a href="catalogo.html?cat=seguridad">Seguridad</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>FerreTodo</h4>
+          <ul>
+            <li><a href="catalogo.html">Catálogo completo</a></li>
+            <li><a href="index.html#ofertas">Ofertas</a></li>
+            <li><a href="index.html#como-funciona">Cómo funciona</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="legal">
+        Sitio de demostración con fines ilustrativos. Los precios son referenciales y no constituyen oferta comercial.
+        FerreTodo no está afiliado a Sodimac, Easy, Construmart, Imperial ni Chilemat; los nombres de tiendas y marcas
+        pertenecen a sus respectivos dueños y se usan solo como referencia de comparación.
+        Ilustraciones de productos propias. © <span data-year>2026</span> FerreTodo.
+      </p>
+    </div>
+  </footer>
+
+  <script defer src="data.js?v=20260703"></script>
+  <script defer src="main.js?v=20260703"></script>
+</body>
+</html>

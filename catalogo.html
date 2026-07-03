@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo — FerreTodo, comparador de precios de ferretería</title>
+  <meta name="description" content="Catálogo completo: compara precios de herramientas, pernos, pinturas y materiales de ferretería entre las grandes tiendas de Chile." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20260703" />
+  <link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="%230b0c0f"/><path d="M18 4 8 18h6l-2 10L22 14h-6l2-10z" fill="%23ff8a00"/></svg>' />
+</head>
+<body>
+
+  <header class="nav is-solid" data-nav>
+    <div class="nav-inner">
+      <a class="logo" href="index.html" aria-label="FerreTodo, inicio">
+        <svg viewBox="0 0 32 32" aria-hidden="true" width="30" height="30"><rect width="32" height="32" rx="7" fill="#1a1d24"/><path d="M18 4 8 18h6l-2 10L22 14h-6l2-10z" fill="#ff8a00"/></svg>
+        Ferre<b>Todo</b>
+      </a>
+      <button class="burger" data-burger aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" data-nav-links>
+        <a href="catalogo.html" class="is-active">Catálogo</a>
+        <a href="index.html#categorias">Categorías</a>
+        <a href="index.html#ofertas">Ofertas</a>
+        <a href="index.html#como-funciona">Cómo funciona</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-catalog">
+    <div class="container">
+
+      <div class="catalog-head">
+        <div>
+          <p class="kicker">Catálogo</p>
+          <h1 data-title>Todos los productos</h1>
+        </div>
+        <span class="result-count" data-count aria-live="polite"></span>
+      </div>
+
+      <div class="toolbar">
+        <button class="btn btn-ghost btn-sm filters-toggle" data-filters-toggle aria-expanded="false">Filtros ☰</button>
+        <form class="search" data-search-form role="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" name="q" placeholder="Buscar en el catálogo…" aria-label="Buscar productos" data-search />
+        </form>
+        <div class="select-wrap">
+          <select data-sort aria-label="Ordenar por">
+            <option value="relevancia">Relevancia</option>
+            <option value="precio-asc">Precio: menor a mayor</option>
+            <option value="precio-desc">Precio: mayor a menor</option>
+            <option value="ahorro">Mayor ahorro</option>
+            <option value="rating">Mejor evaluados</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="active-chips" data-active-chips></div>
+
+      <div class="catalog-layout">
+        <aside class="filters" data-filters aria-label="Filtros">
+          <div class="f-group">
+            <h3>Categoría</h3>
+            <div class="f-list" data-f-cats></div>
+          </div>
+          <div class="f-group">
+            <h3>Marca</h3>
+            <div class="f-list" data-f-brands></div>
+          </div>
+          <div class="f-group">
+            <h3>Precio máximo</h3>
+            <input type="range" min="2000" max="100000" step="1000" value="100000" data-f-price aria-label="Precio máximo" />
+            <div class="range-out"><span>$2.000</span><span data-price-out>Sin límite</span></div>
+          </div>
+          <div class="f-group">
+            <h3>Tienda</h3>
+            <div class="f-list" data-f-stores></div>
+          </div>
+          <button class="btn btn-ghost btn-sm btn-clear" data-clear>Limpiar filtros</button>
+        </aside>
+
+        <section>
+          <div class="grid-products" data-grid></div>
+          <div class="empty" data-empty hidden>
+            <b>Sin resultados</b>
+            No encontramos productos con esos filtros. Prueba ampliando la búsqueda.
+          </div>
+          <noscript>
+            <div class="empty"><b>El catálogo interactivo requiere JavaScript</b>
+            Activa JavaScript para filtrar y comparar precios entre tiendas.</div>
+          </noscript>
+        </section>
+      </div>
+    </div>
+
+    <!-- Modal de producto -->
+    <dialog class="product-modal" data-modal aria-label="Detalle del producto">
+      <button class="modal-close" data-modal-close aria-label="Cerrar">✕</button>
+      <div class="modal-scroll" data-modal-body></div>
+    </dialog>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="legal">
+        Sitio de demostración con fines ilustrativos. Los precios son referenciales y no constituyen oferta comercial.
+        FerreTodo no está afiliado a Sodimac, Easy, Construmart, Imperial ni Chilemat; los nombres de tiendas y marcas
+        pertenecen a sus respectivos dueños y se usan solo como referencia de comparación.
+        Ilustraciones de productos propias. © <span data-year>2026</span> FerreTodo.
+      </p>
+    </div>
+  </footer>
+
+  <script defer src="data.js?v=20260703"></script>
+  <script defer src="main.js?v=20260703"></script>
+  <script defer src="catalog.js?v=20260703"></script>
+</body>
+</html>
